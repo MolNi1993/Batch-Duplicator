@@ -1,0 +1,15 @@
+*.iml
+.gradle/
+.kotlin/
+/local.properties
+/.idea/
+.DS_Store
+/build
+/app/build
+/captures
+.externalNativeBuild
+.cxx
+# Signaturschlüssel und Passwörter gehören nicht in den Quellcode
+signing.properties
+*.jks
+*.keystore
